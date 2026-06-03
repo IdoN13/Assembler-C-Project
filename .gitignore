@@ -1,0 +1,14 @@
+.vs/
+x64/
+Assembler/x64/
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.log
+*.tlog
+*.recipe
+*.user
+*.bin
+*.com
+stdout
